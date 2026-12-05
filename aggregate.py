@@ -48,3 +48,22 @@ print("Mean:", df["revenue"].mean())
 
 # Finding: the distribution is right-skewed, with a median order of $144.00 and a mean of $409.20;
 # a few very large orders pull the mean up, so an analyst should use the median to describe a typical order.
+
+# ── EXERCISE 4: CUSTOM QUESTION ───────────────────────────────
+# Question: Which product categories bring in the most revenue?
+# Chart choice: a bar chart is the clearest way to compare revenue totals across categories.
+category_revenue = df.groupby("product_category")["revenue"].sum().reset_index()
+category_revenue = category_revenue.sort_values("revenue", ascending=False)
+print(category_revenue)
+
+plt.bar(category_revenue["product_category"], category_revenue["revenue"], color="slateblue")
+plt.title("Total Revenue by Product Category")
+plt.xlabel("Product Category")
+plt.ylabel("Revenue ($)")
+plt.xticks(rotation=45)
+plt.tight_layout()
+plt.savefig("charts/q4_custom.png")
+plt.show()
+
+# Finding: Electronics is the top category with $617,205.97 in revenue, about 33% of all sales,
+# and together with Furniture it makes up more than half of total revenue.
