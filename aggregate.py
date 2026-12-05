@@ -34,3 +34,17 @@ plt.savefig("charts/q2_monthly_trend.png")
 plt.show()
 
 # Finding: December is the peak month with $199,684.11 in revenue, about 26.5% above the monthly average of $157,883.43.
+
+# ── EXERCISE 3: ORDER SIZE DISTRIBUTION ───────────────────────
+plt.hist(df["revenue"], bins=20, color="darkorange")
+plt.title("Distribution of Order Size")
+plt.xlabel("Order Revenue ($)")
+plt.ylabel("Number of Orders")
+plt.savefig("charts/q3_order_distribution.png")
+plt.show()
+
+print("Median:", df["revenue"].median())
+print("Mean:", df["revenue"].mean())
+
+# Finding: the distribution is right-skewed, with a median order of $144.00 and a mean of $409.20;
+# a few very large orders pull the mean up, so an analyst should use the median to describe a typical order.
