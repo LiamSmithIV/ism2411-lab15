@@ -79,3 +79,13 @@ plt.show()
 # Difference noticed: the Seaborn version needed less code to style the bars, since sns.barplot
 # reads the column names straight from the DataFrame and gives each bar its own color by default.
 
+# ── EXERCISE 6: MULTIPLE AGGREGATIONS ─────────────────────────
+summary = df.groupby("region").agg(
+    total_revenue=("revenue", "sum"),
+    order_count=("order_id", "count")
+).reset_index()
+summary["avg_order_value"] = summary["total_revenue"] / summary["order_count"]
+print(summary)
+
+# Most orders: South, with 1,439 orders.
+# Highest average order value: North, at $452.25 per order, even though South has the most orders and revenue.
