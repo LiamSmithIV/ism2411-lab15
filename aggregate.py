@@ -1,3 +1,19 @@
+# ISM2411 Lab 15 — Aggregate & Chart — Capstone Warm-up
+# Name: Liam Smith
+#
+# Reflection 1:
+# Yes, mostly. Each chart has a clear title and labeled axes, so the key finding shows up quickly.
+# The category chart's labels are tilted to fit, so a horizontal bar chart might read faster there.
+#
+# Reflection 2:
+# South drove $596,255.96 in revenue, about $106,000 more than West, the second-highest region.
+# December was the peak month at $199,684.11, about 26.5% above the monthly average of $157,883.43.
+# The median order was $144.00 while the mean was $409.20, so a few large orders skew the average up.
+#
+# Reflection 3:
+# Getting Git connected was the hardest part, since the folder was created before the repo was
+# cloned. For the capstone, I'll clone the repo first and then add my files.
+
 import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
