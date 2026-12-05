@@ -67,3 +67,15 @@ plt.show()
 
 # Finding: Electronics is the top category with $617,205.97 in revenue, about 33% of all sales,
 # and together with Furniture it makes up more than half of total revenue.
+
+# ── EXERCISE 5: SEABORN VERSION ───────────────────────────────
+sns.barplot(data=region_revenue, x="region", y="revenue")
+plt.title("Total Revenue by Region")
+plt.xlabel("Region")
+plt.ylabel("Revenue ($)")
+plt.savefig("charts/q1_revenue_by_region.png")
+plt.show()
+
+# Difference noticed: the Seaborn version needed less code to style the bars, since sns.barplot
+# reads the column names straight from the DataFrame and gives each bar its own color by default.
+
